@@ -34,6 +34,10 @@ def fetch_quote():
                 "source": "fallback"
             }
         }
+    
+def dummy():
+    pass
+
 
 def main():
     while True:
