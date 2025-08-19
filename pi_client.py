@@ -13,6 +13,9 @@ fallback_quotes = [
     {"quote": "Don’t wait. The time will never be just right.", "author": "Napoleon Hill"},
     {"quote": "Every day is a new opportunity to grow.", "author": "Unknown"},
     {"quote": "Small steps lead to big changes.", "author": "Unknown"}
+    {"quote": "written by aswathy.", "author": "aswathy"}
+    {"quote": "written by sreejith.", "author": "sreejith"}
+
 ]
 
 def fetch_quote():
